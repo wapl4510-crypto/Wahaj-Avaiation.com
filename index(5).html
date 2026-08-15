@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wahaj Aviation Private Limited | Since 1999</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--p:#5b2b91;--p2:#7e57c2;--gold:#e5b93f;--ink:#292334;--muted:#6d6875;--soft:#f8f6fb}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Poppins,Arial,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+.top{background:#4a2378;color:#fff;font-size:12px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between}
+.top span{margin-right:22px}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 20px #2b15420f}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}
+.brandmark{width:58px;height:58px;border-radius:50%;background:linear-gradient(145deg,#6c38a4,#3e1c68);display:grid;place-items:center;color:#fff;font-size:27px}
+.brand h1{font-size:22px;line-height:1;color:#4a267a}.brand small{font-size:10px;letter-spacing:3px;color:#777}
+nav ul{display:flex;gap:25px;list-style:none;font-size:13px;font-weight:600;color:#4e4855}
+nav a:hover{color:var(--p)}.cta{background:var(--p);color:#fff;padding:12px 18px;border-radius:12px}
+.menu{display:none;font-size:28px;color:var(--p);cursor:pointer}
+.hero{min-height:620px;background-image:url('hero.jpg');background-size:cover;background-position:center;display:flex;align-items:flex-end;justify-content:center;position:relative}
+.hero-image-only .hero-buttons{display:flex;gap:12px;flex-wrap:wrap;position:absolute;left:80px;bottom:42px}
+.hero-buttons .btn{padding:13px 23px;border-radius:12px;font-size:13px;font-weight:700}.primary{background:var(--p);color:#fff}.outline{border:1px solid var(--p);color:var(--p);background:#fff}
+
+.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{padding:13px 23px;border-radius:12px;font-size:13px;font-weight:700}.primary{background:var(--p);color:#fff}.outline{border:1px solid var(--p);color:var(--p)}
+section{padding:80px 0}.heading{text-align:center;max-width:680px;margin:0 auto 40px}.heading .eyebrow{color:var(--p);font-size:12px;letter-spacing:2px;font-weight:800}.heading h2{font-size:35px;margin:5px 0 8px}.heading p{color:var(--muted);font-size:14px}
+.services{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 12px 35px #3b205010;border:1px solid #eee8f5}.card img{width:100%;height:170px;object-fit:cover}.card-body{padding:23px}.card h3{font-size:19px;margin-bottom:8px;color:#3f3150}.card p{font-size:13px;color:var(--muted);margin-bottom:12px}.read{color:var(--p);font-size:13px;font-weight:700}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{font-size:36px;line-height:1.2;margin:7px 0 15px}.about p{color:var(--muted);font-size:14px}.ticks{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:13px}.ticks b{color:var(--p)}
+.stats{margin-top:30px;display:flex;gap:28px}.stat strong{display:block;color:var(--p);font-size:25px}.stat span{font-size:11px;color:#777}
+.dest{background:var(--soft)}.destgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.destbox{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 7px 22px #35204b0b}.destbox img{width:100%;height:120px;object-fit:cover}.destbox p{text-align:center;padding:8px;font-size:12px;font-weight:700;color:#4d4355}
+.mission{background:#fff}.missionbox{background:linear-gradient(135deg,#faf7fd,#f0e9f9);border-radius:25px;padding:45px;text-align:center}.missionbox h2{font-size:32px;color:#4a267a;margin:7px}.missionbox p{max-width:800px;margin:auto;color:#625c68;font-size:14px}
+.contact{background:linear-gradient(135deg,#482276,#6d3ca0);color:#fff}.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.contact h2{font-size:35px;margin-bottom:12px}.contact p{color:#e8ddf1;font-size:14px}.details{margin-top:25px;display:grid;gap:15px;font-size:13px}.details b{display:block;color:#fff}.form{background:#fff;border-radius:18px;padding:25px;display:grid;gap:12px}.form input,.form textarea{border:1px solid #e4ddeb;border-radius:9px;padding:12px;font:inherit}.form textarea{height:110px;resize:none}.send{border:0;background:var(--gold);color:#34250b;padding:13px;border-radius:9px;font-weight:800;cursor:pointer}
+footer{background:#351750;color:#ddd;padding:20px;text-align:center;font-size:12px}.wa{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;z-index:30;box-shadow:0 8px 25px #0003;transition:.2s;text-decoration:none}
+.wa:hover{transform:scale(1.08);box-shadow:0 10px 30px #0004}
+.wa svg{width:34px;height:34px;display:block}
+@media(max-width:850px){.hero{min-height:500px;background-position:center}.hero-image-only .hero-buttons{left:30px;bottom:25px}}.top{display:none}nav{display:none}.menu{display:block}.cards,.about,.contactgrid{grid-template-columns:1fr}.destgrid{grid-template-columns:repeat(3,1fr)}.hero{background-position:62% center}.hero .content{padding:55px 0}.ticks{grid-template-columns:1fr}.stats{flex-wrap:wrap}}
+@media(max-width:500px){.brand h1{font-size:17px}.brandmark{width:48px;height:48px}.nav{height:70px}.destgrid{grid-template-columns:repeat(2,1fr)}section{padding:60px 0}.hero{min-height:650px}.hero h2{font-size:43px}}
+
+/* Interactive service cards */
+.card{position:relative;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-8px);box-shadow:0 18px 42px #3b205018}
+.card::after{content:"View details";position:absolute;right:14px;top:14px;background:#5b2b91;color:#fff;padding:6px 10px;border-radius:20px;font-size:10px;font-weight:700;opacity:0;transform:translateY(-5px);transition:.25s}
+.card:hover::after{opacity:1;transform:translateY(0)}
+.destbox{position:relative;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease}
+.destbox:hover{transform:translateY(-7px);box-shadow:0 14px 30px #35204b18}
+.destbox::after{content:"View details";position:absolute;left:50%;top:47%;transform:translate(-50%,-50%) scale(.9);background:#5b2b91ee;color:#fff;padding:8px 12px;border-radius:20px;font-size:10px;font-weight:700;opacity:0;transition:.25s;white-space:nowrap}
+.destbox:hover::after{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.detail-modal{position:fixed;inset:0;background:#17102099;display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.detail-modal.show{display:flex}
+.detail-card{width:min(520px,95vw);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 25px 80px #0005;position:relative}
+.detail-card img{width:100%;height:220px;object-fit:cover}
+.detail-content{padding:25px}.detail-content h3{color:#4a267a;font-size:25px;margin-bottom:8px}
+.detail-content p{color:#6d6875;font-size:14px;line-height:1.8}
+.detail-close{position:absolute;right:14px;top:14px;border:0;width:36px;height:36px;border-radius:50%;background:#fff;color:#4a267a;font-size:22px;cursor:pointer;box-shadow:0 4px 15px #0002}
+
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><div><span>☎ 0319 0671803 &nbsp; | &nbsp; 0333 9285629</span><span>✉ wahajaviation@gmail.com</span></div><div>Wahaj Aviation Private Limited</div></div></div>
+<header><div class="wrap nav">
+<div class="brand"><div class="brandmark">✈</div><div><h1>WAHAJ AVIATION</h1><small>PRIVATE LIMITED · SINCE 1999</small></div></div>
+<nav><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#destinations">Destinations</a></li><li><a href="#contact">Contact Us</a></li><li><a class="cta" href="#contact">Apply for Visa</a></li></ul></nav><div class="menu">☰</div>
+</div></header>
+
+<section class="hero hero-image-only" id="home" aria-label="Wahaj Aviation hero banner">
+  <div class="hero-buttons">
+    <a class="btn primary" href="#services">Our Packages →</a>
+    <a class="btn outline" href="#contact">Contact Us →</a>
+  </div>
+</section>
+
+<section class="services" id="services"><div class="wrap"><div class="heading"><div class="eyebrow">OUR SERVICES</div><h2>Travel Services You Can Trust</h2><p>Professional support for your tickets, visas and Umrah journey.</p></div>
+<div class="cards">
+<div class="card service-card" data-title="Ticketing Services" data-image="ticketing.jpg" data-details="Expert in international and domestic ticketing. Contact us for flight options, routes, fares and booking assistance."><img src="ticketing.jpg"><div class="card-body"><h3>Ticketing Services</h3><p>Expert in international & domestic ticketing with reliable travel service.</p><a class="read" href="#contact">Book Your Ticket →</a></div></div>
+<div class="card service-card" data-title="Visa Assistance" data-image="visa.jpg" data-details="Get professional guidance for your visa application and travel documentation. Fill in the contact form and your request will be sent directly to our WhatsApp."><img src="visa.jpg"><div class="card-body"><h3>Visa Assistance</h3><p>Apply your visa anywhere you want to go with professional guidance.</p><a class="read" href="#contact">Apply for Visa →</a></div></div>
+<div class="card service-card" data-title="5 Star Umrah" data-image="umrah.jpg" data-details="Ask us about comfortable 5 Star Umrah packages, travel arrangements and dedicated assistance for your journey."><img src="umrah.jpg"><div class="card-body"><h3>5 Star Umrah</h3><p>Comfortable Umrah packages with dedicated travel assistance.</p><a class="read" href="#contact">Ask About Umrah →</a></div></div>
+</div></div></section>
+
+<section id="about"><div class="wrap about"><div>
+<div class="heading" style="text-align:left;margin:0"><div class="eyebrow">ABOUT US</div><h2>Wahaj Aviation Private Limited<br>Since 1999</h2><p>We are a trusted name in the travel industry, providing professional travel solutions with honest guidance and excellent customer service.</p></div>
+<div class="ticks"><div><b>✓</b> International Ticketing</div><div><b>✓</b> Domestic Ticketing</div><div><b>✓</b> Visa Assistance</div><div><b>✓</b> 5 Star Umrah</div></div>
+<div class="stats"><div class="stat"><strong>25+</strong><span>Years Experience</span></div><div class="stat"><strong>10K+</strong><span>Happy Clients</span></div><div class="stat"><strong>6+</strong><span>Destinations</span></div></div>
+</div><div class="missionbox"><div class="eyebrow">OUR MISSION</div><h2>Making Every Journey Easier</h2><p>Our mission is to provide reliable, cost-effective and quality travel services while making every customer's journey safe, smooth and memorable.</p><br><div style="font-size:55px;color:#6d3ca0">✈</div></div></div></section>
+
+<section class="dest" id="destinations"><div class="wrap"><div class="heading"><div class="eyebrow">EXPLORE</div><h2>Our Destinations</h2><p>Travel assistance for popular destinations.</p></div><div class="destgrid">
+<div class="destbox destination-card" data-title="Singapore" data-image="singapore.jpg" data-details="Modern city travel, attractions, shopping and business travel assistance. Contact us for ticketing and visa guidance."><img src="singapore.jpg"><p>Singapore</p></div><div class="destbox destination-card" data-title="Malaysia" data-image="malaysia.jpg" data-details="Explore Kuala Lumpur, Langkawi and other popular destinations with ticketing and travel assistance."><img src="malaysia.jpg"><p>Malaysia</p></div><div class="destbox destination-card" data-title="Thailand" data-image="thailand.jpg" data-details="Travel assistance for Bangkok, Phuket and other popular Thai destinations, including ticketing and visa guidance."><img src="thailand.jpg"><p>Thailand</p></div><div class="destbox destination-card" data-title="Indonesia" data-image="indonesia.jpg" data-details="Plan your Indonesia trip with flight ticketing and travel guidance for destinations such as Bali and Jakarta."><img src="indonesia.jpg"><p>Indonesia</p></div><div class="destbox destination-card" data-title="Sri Lanka" data-image="srilanka.jpg" data-details="Travel support for Sri Lanka including ticketing and destination guidance for your holiday."><img src="srilanka.jpg"><p>Sri Lanka</p></div><div class="destbox destination-card" data-title="Kenya" data-image="kenya.jpg" data-details="Travel assistance for Kenya including flight ticketing and guidance for your international journey."><img src="kenya.jpg"><p>Kenya</p></div>
+</div></div></section>
+
+<section class="mission"><div class="wrap"><div class="missionbox"><div class="eyebrow">WAHAJ AVIATION</div><h2>Your Travel Partner Since 1999</h2><p>From your first inquiry to your destination, our team is here to make your travel arrangements simple and dependable.</p></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap contactgrid"><div><div class="eyebrow">GET IN TOUCH</div><h2>Let's Plan Your Journey</h2><p>For ticketing, visa assistance or Umrah packages, contact Wahaj Aviation.</p><div class="details"><div>☎ <b>0319 0671803</b><br><b>0333 9285629</b><br><b>03009285629</b></div><div>✉ <b>wahajaviation@gmail.com</b></div><div>📍 <b>Wahaj Aviation Private Limited</b><br><b>Travel and Tour Mart</b></div></div></div>
+<form class="form" onsubmit="sendWhatsApp(event)"><input id="n" placeholder="Your Name" required><input id="p" placeholder="Your Phone" required><textarea id="m" placeholder="Tell us what you need..." required></textarea><button class="send">Send Message on WhatsApp ✈</button></form></div></section>
+
+<div class="detail-modal" id="detailModal" onclick="closeDetail(event)">
+  <div class="detail-card">
+    <button class="detail-close" onclick="closeDetail()" aria-label="Close">×</button>
+    <img id="detailImage" src="" alt="">
+    <div class="detail-content">
+      <h3 id="detailTitle"></h3>
+      <p id="detailText"></p>
+      <br>
+      <a class="btn primary" href="#contact" onclick="closeDetail()">Contact Us →</a>
+    </div>
+  </div>
+</div>
+
+<footer>© <span id="year"></span> Wahaj Aviation Private Limited · Travel and Tour Mart · All Rights Reserved.</footer>
+<a class="wa" href="https://wa.me/923339285629" target="_blank" aria-label="Chat with Wahaj Aviation on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M19.11 17.29c-.27-.14-1.61-.8-1.86-.89-.25-.09-.43-.14-.61.14-.18.27-.7.89-.86 1.07-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.56.12-.12.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.48-.84-2.03-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27s.98 2.64 1.11 2.82c.14.18 1.92 2.93 4.65 4.11.65.28 1.15.45 1.54.57.65.21 1.24.18 1.71.11.52-.08 1.61-.66 1.84-1.3.23-.64.23-1.19.16-1.3-.07-.11-.25-.18-.52-.32z"/>
+    <path fill="currentColor" d="M16.02 3.2c-7.05 0-12.78 5.73-12.78 12.78 0 2.25.59 4.36 1.63 6.19L3.2 28.8l6.81-1.64a12.74 12.74 0 0 0 6.01 1.51h.01c7.05 0 12.78-5.73 12.78-12.78S23.07 3.2 16.02 3.2zm0 23.38h-.01a10.6 10.6 0 0 1-5.4-1.47l-.39-.23-4.04.97 1.08-3.94-.25-.4a10.6 10.6 0 1 1 9.01 5.07z"/>
+  </svg>
+</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function sendWhatsApp(e){e.preventDefault();let n=document.getElementById('n').value,p=document.getElementById('p').value,m=document.getElementById('m').value;let t=`Assalam o Alaikum Wahaj Aviation,%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AInquiry: ${encodeURIComponent(m)}`;window.open('https://wa.me/923339285629?text='+t,'_blank')}
+
+document.querySelectorAll('.service-card,.destination-card').forEach(function(card){
+  card.addEventListener('click', function(e){
+    if(e.target.closest('a')) return;
+    document.getElementById('detailImage').src = card.dataset.image;
+    document.getElementById('detailImage').alt = card.dataset.title;
+    document.getElementById('detailTitle').textContent = card.dataset.title;
+    document.getElementById('detailText').textContent = card.dataset.details;
+    document.getElementById('detailModal').classList.add('show');
+  });
+});
+function closeDetail(e){
+  if(!e || e.target.id === 'detailModal' || e.target.closest('.detail-close')){
+    document.getElementById('detailModal').classList.remove('show');
+  }
+}
+document.addEventListener('keydown', function(e){
+  if(e.key === 'Escape') document.getElementById('detailModal').classList.remove('show');
+});
+
+</script>
+</body></html>
